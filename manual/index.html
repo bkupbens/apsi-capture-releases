@@ -75,7 +75,7 @@ td:first-child { white-space: normal; }
 <section class="cover">
   <h1>APSI Capture — User's Manual</h1>
   <p class="sub">The photographer's app from Action Plus Sports Images: the card, the choice, the caption, the correction and the wire, in one window.</p>
-  <p class="meta">For build 417 · 28 November 2026</p>
+  <p class="meta">For build 419 · 28 November 2026</p>
 </section>
 
 <div class="toc"><span class="toctitle">Contents</span><ul>
@@ -211,7 +211,7 @@ td:first-child { white-space: normal; }
 <h3 id="ready">Ready</h3>
 <p>A frame is <strong>ready</strong> when it has been both captioned and edited. Transmit sends the ready frames and says what is missing from the others — <em>no caption</em>, <em>caption not confirmed</em>, <em>not edited</em>. Nothing stops you sending an unfinished frame when the whistle is close; the list just tells you what you are sending.</p>
 <h3 id="where-your-work-is-kept">Where your work is kept</h3>
-<p>Beside each frame, in a <kbd>.XMP</kbd> sidecar: the batch colour, rating, tag, the caption, and the correction. The raw file is never written to. The sidecars are the ones Photo Mechanic writes, so a card marked up in Photo Mechanic opens here with its colour classes intact, and the other way round. A JPEG marked in Photo Mechanic carries its marks inside the file rather than beside it; those are read too.</p>
+<p>Beside each frame, in a <kbd>.XMP</kbd> sidecar: the batch colour, rating, tag, the caption, and the correction. The raw file is never written to. The sidecars are the ones Photo Mechanic writes, so a card marked up in Photo Mechanic opens here with its colour classes intact, and the other way round. A JPEG marked in Photo Mechanic carries its marks inside the file rather than beside it; those are read too. A sidecar goes only with the file it was written for: where a raw and a JPEG share a name, <code>name.XMP</code> is the raw's, and the JPEG never reads or writes it — it shows what is inside it, and its own marks go in <code>name.jpg.XMP</code>.</p>
 <p>Nothing Capture writes ever replaces a file that is already there. Where a name is taken by a different picture, the new one lands beside it as <kbd>-2</kbd>, or, when you are watching, Capture asks first.</p>
 <h2 class="chapter" id="installing-and-updating">Installing and updating</h2>
 <p class="lede">Install once from the DMG; after that the app updates itself.</p>
