@@ -75,7 +75,7 @@ td:first-child { white-space: normal; }
 <section class="cover">
   <h1>APSI Capture — User's Manual</h1>
   <p class="sub">The photographer's app from Action Plus Sports Images: the card, the choice, the caption, the correction and the wire, in one window.</p>
-  <p class="meta">For build 439 · 4 December 2026</p>
+  <p class="meta">For build 441 · 4 December 2026</p>
 </section>
 
 <div class="toc"><span class="toctitle">Contents</span><ul>
@@ -554,16 +554,16 @@ td:first-child { white-space: normal; }
 </ol>
 <p><strong>Photo moves behind the box</strong> is Lightroom's interaction, and the default: drag inside to move the picture, outside to straighten. <kbd>x</kbd> turns the box on its side; <kbd>return</kbd> keeps the crop, <kbd>esc</kbd> puts it back. Nothing is dimmed — what is being cut away stays at full brightness, which is how you decide whether to cut it. A thirds grid shows while framing and a fine grid while straightening, since finding level is the hard part. Straightening shrinks the box to keep it inside the photograph.</p>
 <p><strong>Auto Level</strong> (or <strong>Auto</strong> beside the angle) straightens the frame on its own uprights — poles, fence posts, glass stanchions, the edges of sign panels, goal posts — or on a level line running most of the way across it, and puts the angle on exactly as the slider would. Where several agree it goes with them. With no upright it can trust, it levels to the edge of the field, but only when it can see that edge running straight across most of the frame; it never assumes a field. Where there is nothing straight to go by it says so and leaves the angle as it was. It reads the picture you see, so check the result as you would your own, and adjust the slider if you disagree.</p>
-<p><strong>Edit ▸ Auto Straighten</strong> (<kbd>⌥⌘U</kbd>) does the same to every frame picked, from the grid or anywhere else: each frame is read on its own and given its own angle, not the first frame's. The status bar counts them through, and says how many had nothing straight to go by; those are left as they were. One <kbd>⌘Z</kbd> takes the whole batch back.</p>
+<p><strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘U</kbd>) does the same to every frame picked, from the grid or anywhere else: each frame is read on its own and given its own angle, not the first frame's. The status bar counts them through, and says how many had nothing straight to go by; those are left as they were. One <kbd>⌘Z</kbd> takes the whole batch back.</p>
 <p><strong>Auto Crop</strong> crops the frame the way the desk crops: on the player the camera was focused on, with the ball if it is close, the players touching him, and a keeper lying near him, but not a player with his back to the camera. The size follows the size of the play: a small, distant player gets a generous frame, a big one is barely cropped. It goes vertical only when the play is narrow enough for a vertical to hold it whole (never in hockey or baseball). The play sits level, with a little more room above than below. In soccer, hockey and NFL a horizontal puts the player a little off centre, with the space toward the ball, or the way he is facing. An edge never cuts another player's face in half. An F1 car, or a pack of them, is sized as a car, and a pack is centred on the car at the focus point; a line-up shot as a panorama keeps the whole line. The sport is read from the frame's headline, event and keywords. Every crop keeps the photograph's own ratio, horizontal or vertical. It crops at the angle the frame has, and the box stays on the photograph. It never chooses to keep a frame wide for the place — that is yours. Where it finds nothing to crop on, it says so and leaves the crop as it was.</p>
 <p><strong>Auto Edit</strong> (the <strong>Level + Crop</strong> button) is the two together: Auto Level first, then Auto Crop on the straightened picture. Colour and tone are left alone. <kbd>⇧A</kbd> adds Auto Tone, read from each frame as it arrived, as the Edit screen's <strong>Auto</strong> reads it. Use <kbd>x</kbd> if it chose the other shape.</p>
-<p>The keys <kbd>a</kbd>, <kbd>⇧A</kbd>, <kbd>l</kbd> and <kbd>k</kbd> act on the current frame only, never on the frames picked, and at once: nothing waits for them, and they wait for nothing, so you can press one after another. <strong>Edit ▸ Auto Crop</strong> (<kbd>⌥⌘R</kbd>), <strong>Edit ▸ Auto Edit (Level + Crop)</strong> (<kbd>⌥⌘E</kbd>), <strong>Edit ▸ Auto Edit + Tone (Level + Crop + Tone)</strong> (<kbd>⇧⌥⌘E</kbd>) and <strong>Edit ▸ Auto Straighten</strong> (<kbd>⌥⌘U</kbd>) do the same to every frame picked, each read on its own, and one <kbd>⌘Z</kbd> takes the batch back. Past fifty frames they ask first; <kbd>Esc</kbd> in the grid stops a batch, and nothing changes. The ingest sheet can Auto Edit every frame as it arrives (see <a href="#ingest-a-card">Ingest a card</a>).</p>
+<p>The keys <kbd>a</kbd>, <kbd>⇧A</kbd>, <kbd>l</kbd> and <kbd>k</kbd> act on the current frame only, never on the frames picked, and at once: nothing waits for them, and they wait for nothing, so you can press one after another. <strong>Edit ▸ Auto Crop</strong> (<kbd>⌥⌘R</kbd>), <strong>Edit ▸ Auto Edit (Level + Crop)</strong> (<kbd>⌥⌘E</kbd>), <strong>Edit ▸ Auto Edit + Tone (Level + Crop + Tone)</strong> (<kbd>⇧⌥⌘E</kbd>) and <strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘U</kbd>) do the same to every frame picked, each read on its own, and one <kbd>⌘Z</kbd> takes the batch back. Past fifty frames they ask first; <kbd>Esc</kbd> in the grid stops a batch, and nothing changes. The ingest sheet can Auto Edit every frame as it arrives (see <a href="#ingest-a-card">Ingest a card</a>).</p>
 <h3 id="before-and-after">Before and after</h3>
 <p><kbd>\</kbd> shows the frame as it came off the camera; press it again for your version.</p>
 <h3 id="working-across-a-run">Working across a run</h3>
 <p>Correct one frame, then push the settings out:</p>
 <ul>
-<li><strong>Copy Settings…</strong> (<kbd>⌥⌘C</kbd>) opens a panel of tick boxes, as in Lightroom: white balance, tone, presence, sharpening, noise reduction, the Capture-only looks, crop and straighten. Tick what should travel and press <kbd>Return</kbd>. It remembers your ticks, so <kbd>⌥⌘C</kbd> then <kbd>Return</kbd> is enough next time. Crop and straighten start unticked. Straighten carries the same angle to every frame. <strong>Auto straighten</strong> instead reads each frame it reaches and gives it its own angle, as <strong>Edit ▸ Auto Straighten</strong> does; ticking one unticks the other. Those angles land a moment after the rest, as the frames are read, and are their own <kbd>⌘Z</kbd>.</li>
+<li><strong>Copy Settings…</strong> (<kbd>⌥⌘C</kbd>) opens a panel of tick boxes, as in Lightroom: white balance, tone, presence, sharpening, noise reduction, the Capture-only looks, crop and straighten. Tick what should travel and press <kbd>Return</kbd>. It remembers your ticks, so <kbd>⌥⌘C</kbd> then <kbd>Return</kbd> is enough next time. Crop and straighten start unticked. Straighten carries the same angle to every frame. <strong>Auto level</strong> instead reads each frame it reaches and gives it its own angle, as <strong>Edit ▸ Auto Level</strong> does; ticking one unticks the other. Those angles land a moment after the rest, as the frames are read, and are their own <kbd>⌘Z</kbd>.</li>
 <li><strong>Paste Settings</strong> (<kbd>⌥⌘V</kbd>) puts what you copied on every frame picked, or on the current frame if none is. Everything you left unticked stays as that frame has it. The <strong>Paste</strong> button above the sliders does the same.</li>
 <li><strong>Sync Settings to Selection…</strong> (<kbd>⇧⌘S</kbd>, or <strong>Sync settings…</strong> under the filmstrip) opens the same panel and sends the current frame to every frame picked with it, with nothing copied first. Pick the run in the filmstrip (click, <kbd>⇧</kbd>-click, or <strong>All</strong>); the frame you corrected stays the primary.</li>
 </ul>
@@ -933,7 +933,7 @@ td:first-child { white-space: normal; }
 </tr>
 <tr>
 <td><kbd>⌥⌘U</kbd></td>
-<td>Auto Straighten — every frame picked, each to its own angle</td>
+<td>Auto Level — every frame picked, each to its own angle</td>
 </tr>
 <tr>
 <td><kbd>⌥⌘R</kbd></td>
@@ -941,7 +941,7 @@ td:first-child { white-space: normal; }
 </tr>
 <tr>
 <td><kbd>⌥⌘E</kbd></td>
-<td>Auto Edit (Level + Crop) — every frame picked: Auto Straighten, then Auto Crop on the straightened picture</td>
+<td>Auto Edit (Level + Crop) — every frame picked: Auto Level, then Auto Crop on the straightened picture</td>
 </tr>
 <tr>
 <td><kbd>⇧⌥⌘E</kbd></td>
