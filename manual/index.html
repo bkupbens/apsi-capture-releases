@@ -75,7 +75,7 @@ td:first-child { white-space: normal; }
 <section class="cover">
   <h1>APSI Capture — User's Manual</h1>
   <p class="sub">The photographer's app from Action Plus Sports Images: the card, the choice, the caption, the correction and the wire, in one window.</p>
-  <p class="meta">For build 441 · 4 December 2026</p>
+  <p class="meta">For build 445 · 4 December 2026</p>
 </section>
 
 <div class="toc"><span class="toctitle">Contents</span><ul>
@@ -151,6 +151,7 @@ td:first-child { white-space: normal; }
 <li><a href="#ftp-destinations">FTP destinations</a></li>
 <li><a href="#xmp-templates">XMP templates</a></li>
 <li><a href="#code-replacement">Code replacement</a></li>
+<li><a href="#apsi-sideline">APSI Sideline</a></li>
 <li><a href="#the-window_1">The window</a></li>
 </ul>
 </li>
@@ -555,9 +556,9 @@ td:first-child { white-space: normal; }
 <p><strong>Photo moves behind the box</strong> is Lightroom's interaction, and the default: drag inside to move the picture, outside to straighten. <kbd>x</kbd> turns the box on its side; <kbd>return</kbd> keeps the crop, <kbd>esc</kbd> puts it back. Nothing is dimmed — what is being cut away stays at full brightness, which is how you decide whether to cut it. A thirds grid shows while framing and a fine grid while straightening, since finding level is the hard part. Straightening shrinks the box to keep it inside the photograph.</p>
 <p><strong>Auto Level</strong> (or <strong>Auto</strong> beside the angle) straightens the frame on its own uprights — poles, fence posts, glass stanchions, the edges of sign panels, goal posts — or on a level line running most of the way across it, and puts the angle on exactly as the slider would. Where several agree it goes with them. With no upright it can trust, it levels to the edge of the field, but only when it can see that edge running straight across most of the frame; it never assumes a field. Where there is nothing straight to go by it says so and leaves the angle as it was. It reads the picture you see, so check the result as you would your own, and adjust the slider if you disagree.</p>
 <p><strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘U</kbd>) does the same to every frame picked, from the grid or anywhere else: each frame is read on its own and given its own angle, not the first frame's. The status bar counts them through, and says how many had nothing straight to go by; those are left as they were. One <kbd>⌘Z</kbd> takes the whole batch back.</p>
-<p><strong>Auto Crop</strong> crops the frame the way the desk crops: on the player the camera was focused on, with the ball if it is close, the players touching him, and a keeper lying near him, but not a player with his back to the camera. The size follows the size of the play: a small, distant player gets a generous frame, a big one is barely cropped. It goes vertical only when the play is narrow enough for a vertical to hold it whole (never in hockey or baseball). The play sits level, with a little more room above than below. In soccer, hockey and NFL a horizontal puts the player a little off centre, with the space toward the ball, or the way he is facing. An edge never cuts another player's face in half. An F1 car, or a pack of them, is sized as a car, and a pack is centred on the car at the focus point; a line-up shot as a panorama keeps the whole line. The sport is read from the frame's headline, event and keywords. Every crop keeps the photograph's own ratio, horizontal or vertical. It crops at the angle the frame has, and the box stays on the photograph. It never chooses to keep a frame wide for the place — that is yours. Where it finds nothing to crop on, it says so and leaves the crop as it was.</p>
+<p><strong>Auto Crop</strong> crops the frame the way the desk crops: on the player the camera was focused on, with the ball if it is close, the players touching him, and a keeper lying near him, but not a player with his back to the camera. The size follows the size of the play: a small, distant player gets a generous frame, a big one is barely cropped. It goes vertical only when the play is narrow enough for a vertical to hold it whole (never in hockey or baseball). The play sits level, with a little more room above than below. In soccer, hockey and NFL a horizontal puts the player a little off centre, with the space toward the ball, or the way he is facing. An edge never cuts another player's face in half, and never a hand or a foot of the play: the crop moves, or grows, to take them in. A foot the photograph itself cuts off is cut cleanly at mid-shin rather than half shown. An F1 car, or a pack of them, is sized as a car, and a pack is centred on the car at the focus point; a line-up shot as a panorama keeps the whole line. The sport is read from the frame's headline, event and keywords. Every crop keeps the photograph's own ratio, horizontal or vertical. It crops at the angle the frame has, and the box stays on the photograph. It never chooses to keep a frame wide for the place — that is yours. Where it finds nothing to crop on, it says so and leaves the crop as it was.</p>
 <p><strong>Auto Edit</strong> (the <strong>Level + Crop</strong> button) is the two together: Auto Level first, then Auto Crop on the straightened picture. Colour and tone are left alone. <kbd>⇧A</kbd> adds Auto Tone, read from each frame as it arrived, as the Edit screen's <strong>Auto</strong> reads it. Use <kbd>x</kbd> if it chose the other shape.</p>
-<p>The keys <kbd>a</kbd>, <kbd>⇧A</kbd>, <kbd>l</kbd> and <kbd>k</kbd> act on the current frame only, never on the frames picked, and at once: nothing waits for them, and they wait for nothing, so you can press one after another. <strong>Edit ▸ Auto Crop</strong> (<kbd>⌥⌘R</kbd>), <strong>Edit ▸ Auto Edit (Level + Crop)</strong> (<kbd>⌥⌘E</kbd>), <strong>Edit ▸ Auto Edit + Tone (Level + Crop + Tone)</strong> (<kbd>⇧⌥⌘E</kbd>) and <strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘U</kbd>) do the same to every frame picked, each read on its own, and one <kbd>⌘Z</kbd> takes the batch back. Past fifty frames they ask first; <kbd>Esc</kbd> in the grid stops a batch, and nothing changes. The ingest sheet can Auto Edit every frame as it arrives (see <a href="#ingest-a-card">Ingest a card</a>).</p>
+<p>The keys <kbd>a</kbd>, <kbd>⇧A</kbd>, <kbd>l</kbd> and <kbd>k</kbd> act on the current frame only, never on the frames picked, and at once: nothing waits for them, and they wait for nothing, so you can press one after another. On the big view, Caption and Edit, the frame is read for them as soon as it has been on screen half a second, so the key only puts on what is already known. <strong>Edit ▸ Auto Crop</strong> (<kbd>⌥⌘R</kbd>), <strong>Edit ▸ Auto Edit (Level + Crop)</strong> (<kbd>⌥⌘E</kbd>), <strong>Edit ▸ Auto Edit + Tone (Level + Crop + Tone)</strong> (<kbd>⇧⌥⌘E</kbd>) and <strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘U</kbd>) do the same to every frame picked, each read on its own, and one <kbd>⌘Z</kbd> takes the batch back. Past fifty frames they ask first; <kbd>Esc</kbd> in the grid stops a batch, and nothing changes. The ingest sheet can Auto Edit every frame as it arrives (see <a href="#ingest-a-card">Ingest a card</a>).</p>
 <h3 id="before-and-after">Before and after</h3>
 <p><kbd>\</kbd> shows the frame as it came off the camera; press it again for your version.</p>
 <h3 id="working-across-a-run">Working across a run</h3>
@@ -658,6 +659,18 @@ td:first-child { white-space: normal; }
 <li><strong>When a code is not found</strong> — left as typed, or whatever you put here.</li>
 <li>When two sheets disagree about a code, the window says so: the file read last wins, so switch one off or edit it.</li>
 </ul>
+<h3 id="apsi-sideline">APSI Sideline</h3>
+<p><strong>File ▸ Sideline…</strong>. Sideline is the phone app. It keeps a copy of Capture's XMP templates, code files and presets, and sends its own back, so a template or squad list is built once, on the Mac.</p>
+<ul>
+<li><strong>Serve to Sideline</strong> is the switch. While it is on, Capture serves the phone whenever Capture is open, whether or not the camera is sending.</li>
+<li><strong>Show Pairing Code</strong> shows a QR code, and turns the switch on. In Sideline, scan it once: the phone keeps this Mac's addresses and password. The code is a password, so show it only to your own phone.</li>
+<li><strong>New Pairing Code</strong> replaces the password. A phone paired with the old one has to scan again.</li>
+<li>The phone and the Mac must be on the same Wi-Fi, or the Mac on the phone's hotspot. Away from it, Sideline works from its last copy.</li>
+<li>What you change in Capture reaches the phone at its next sync, every 30 seconds while Sideline is open. The template in use on the Mac becomes the one in use on the phone.</li>
+<li>A template, code file or preset sent from the phone joins Capture's own within a few seconds: a template is put in use, a code file is switched on.</li>
+<li>A frame sent from the phone is marked sent and coloured purple, the JPEG and the raw alike: at once if it is already in Capture, otherwise when its card comes in. So you can see it has gone out and need not process it again. Only frames the phone sent turn purple, and only once: a colour you give it afterwards stays. If the phone sent it to a server with the same name as one of your FTP destinations, Transmit leaves it out, as it does a frame sent from here.</li>
+</ul>
+<p>The phone icon in the status bar is green while Sideline is in touch: it has synced in the last minute and a half. Grey means the phone is away, or Sideline is closed. Click it to open the window. Sideline shows a Mac in the same way.</p>
 <h3 id="the-window_1">The window</h3>
 <ul>
 <li><strong>Window ▸ Panels on the Left</strong> puts the caption and edit panels on the left, for a second screen that sits that way.</li>
@@ -713,7 +726,7 @@ td:first-child { white-space: normal; }
 <tr>
 <td>Tick in the Transmit list</td>
 <td>Transmit</td>
-<td>sent</td>
+<td>sent, from here or from Sideline to a server of the same name</td>
 </tr>
 <tr>
 <td>Red text in the Transmit list</td>
@@ -723,7 +736,7 @@ td:first-child { white-space: normal; }
 </tbody>
 </table></div>
 <h3 id="the-status-bar">The status bar</h3>
-<p>Left to right: what the app is doing (<em>Scanning…</em>, or the current frame and the batch counts), the <strong>ftp</strong> and <strong>tethered</strong> lights, how many frames are ready, the loupe slider and factor, and every key with what it does. Press a key while a text field has the keyboard and the field gets it: click a photograph to take the keys back.</p>
+<p>Left to right: what the app is doing (<em>Scanning…</em>, or the current frame and the batch counts), the <strong>ftp</strong> and <strong>tethered</strong> lights, the <strong>Sideline</strong> phone when Capture is serving it (green while the phone is in touch), how many frames are ready, the loupe slider and factor, and every key with what it does. Press a key while a text field has the keyboard and the field gets it: click a photograph to take the keys back.</p>
 <h3 id="keyboard-shortcuts">Keyboard shortcuts</h3>
 <p>Single letters work whenever a text field does not have the keyboard.</p>
 <h4 id="screens-and-views">Screens and views</h4>
