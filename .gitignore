@@ -1,4 +1,4 @@
 # Written by apsi-capture/tools/feed-trim.sh: the newest 10 installers only.
 old_updates/*
+!old_updates/APSI-Capture-b8bbc54.dmg
 !old_updates/APSI-Capture-4934c9c.dmg
-!old_updates/APSI-Capture-94013c0.dmg
