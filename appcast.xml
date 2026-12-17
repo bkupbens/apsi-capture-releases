@@ -3,6 +3,22 @@
     <channel>
         <title>APSI Capture</title>
         <item>
+            <title>0.1.467</title>
+            <pubDate>Wed, 16 Dec 2026 20:42:57 -0800</pubDate>
+            <sparkle:version>467</sparkle:version>
+            <sparkle:shortVersionString>0.1.467</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI-Capture-02e1291.dmg" length="30999953" type="application/octet-stream" sparkle:edSignature="jSBSz+uCQdgQt2QJnRKzMZFlJaGn5KO6+fEfSroS1LZfHm7JOPpNue6nnGNa0FCJxYe+2JmxKt+t8HQImeY/CQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture467-463.delta" sparkle:deltaFrom="463" length="830134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9xUMjokbLjmaE9hbWG51z7KnqT+AT4R4uD9eglo2cRV3C6FYFMq7rDrsZ0VwoD7+wk+5pXbjYMQPr18EvSzJDg=="/>
+                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture467-461.delta" sparkle:deltaFrom="461" length="1022782" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6DG6T1DG/pZk+KglC4GVSDvosPe3PwxRzsn4BTo9hhdP7oPduBciWaNKRxiHdNGfOObhnCdpbd+uJIvbvWGWAw=="/>
+                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture467-460.delta" sparkle:deltaFrom="460" length="1031262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rfsLFF5U90C0nniFbHp0LZLV8742Ez4ZBarmtWvpm9bL+Q0XFqVSAdfZGy5CDQqP2kNdFeSKLmFdP2tDUlKTAQ=="/>
+                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture467-458.delta" sparkle:deltaFrom="458" length="1028634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2Yn8WGPy4lXErg3/dArcea4eysAW/JsZqbrmqzEDlWi+NvgA6XpxZR6CsgOWoG7e+74ebXYJd17+LVGteaUXDQ=="/>
+                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture467-455.delta" sparkle:deltaFrom="455" length="1274590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sDQms4nJUB1HOEmo+8HgKgNYnXP3wVgFYWtyWTAT5b3ezWtQP+NC2XtwMgfHuOcCoysdIT1779e+jFEIi3UyDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.463</title>
             <pubDate>Tue, 15 Dec 2026 12:35:08 -0800</pubDate>
             <sparkle:version>463</sparkle:version>
@@ -32,22 +48,6 @@
                 <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture461-455.delta" sparkle:deltaFrom="455" length="949930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="egLJsh0qDG00d5UvD6jJjVAPoYZZ0RI7jiREr/bGfZI7pt1q8TJTSp+HKZ3cuLICNRCXbctz1CCCBtdLl84PBg=="/>
                 <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture461-453.delta" sparkle:deltaFrom="453" length="1062090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CFC/V66h0++huCAoPzCa5OOkRLmJO/CgOThdT5Zp8u5iARjxrLdtr10RztTiUKZQxF2URVrh+SvhnnOit7ePBw=="/>
                 <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture461-450.delta" sparkle:deltaFrom="450" length="1127398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zOOMTL5MwECuHej2LyyEFAk1lQ4TmOSM9tvpw1Bod1L1G+VbPK8R6vIFY9pMHYBN3oiwsLc3gVwBhS6wBtqRBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.460</title>
-            <pubDate>Mon, 14 Dec 2026 16:29:40 -0800</pubDate>
-            <sparkle:version>460</sparkle:version>
-            <sparkle:shortVersionString>0.1.460</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI-Capture-f7230f3.dmg" length="30930171" type="application/octet-stream" sparkle:edSignature="iEVXQEIHQ/LyQ4GZT3Bnbx5M4wMNyd3bwQAY1iYmGtcUbIghSIPnVCgiYlRf2nq0uL9wpURxrRzwa6KYVM9KCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture460-458.delta" sparkle:deltaFrom="458" length="475338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ne619ea2713owqaPcWX/PvCRcPrQ2HBRoTtsMiX1Hvk92FzTTyoopJnwsOkeO4eYBOBV4cAOQrobQoZ5GhaABg=="/>
-                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture460-455.delta" sparkle:deltaFrom="455" length="946906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CMy4MKOQ52FM0nCK+yvyA0HlcRt8erXlJatqiiLbSRH201Yftj5YJHJV90wHi2fm6s2+coS84n4t6w/6K9ylAA=="/>
-                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture460-453.delta" sparkle:deltaFrom="453" length="1048042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iiHdnxCNp0HHzM0CiYemnfmnyxgLt+D65pwP0lpFiZofso88CpRiNAgFIURbvhsB5EpeUDXdb0ve29DChx1uAw=="/>
-                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture460-450.delta" sparkle:deltaFrom="450" length="1108658" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8lOxEovOadLRVxbzVXKnX65kY7A57AfQC35OSC1Bp50t/mJSLHkQQSfin2x1pWZHOmfaTDsi8qTKFjFEuSi0Bw=="/>
-                <enclosure url="https://bkupbens.github.io/apsi-capture-releases/APSI%20Capture460-449.delta" sparkle:deltaFrom="449" length="1113682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xdMq2buKBXGAHV3m5AkkLVgxfJkjCXI8GOEl9lRCE7F+Kmy5vrDDMOen/+r3va8Ib3EWEK+pHrlk8936dw63Cg=="/>
             </sparkle:deltas>
         </item>
     </channel>

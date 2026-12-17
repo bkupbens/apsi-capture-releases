@@ -75,7 +75,7 @@ td:first-child { white-space: normal; }
 <section class="cover">
   <h1>APSI Capture — User's Manual</h1>
   <p class="sub">The photographer's app from Action Plus Sports Images: the card, the choice, the caption, the correction and the wire, in one window.</p>
-  <p class="meta">For build 463 · 16 December 2026</p>
+  <p class="meta">For build 464 · 16 December 2026</p>
 </section>
 
 <div class="toc"><span class="toctitle">Contents</span><ul>
@@ -293,7 +293,7 @@ td:first-child { white-space: normal; }
 <ol>
 <li><strong>From Card</strong> copies a card in the reader. <strong>From Camera</strong> takes frames from the camera itself, over FTP or the cable — see below.</li>
 <li><strong>Source</strong> — the cards mounted. <strong>Rescan</strong> looks again; <strong>Select Folder…</strong> picks any folder.</li>
-<li><strong>Download images</strong> copies the frames (each one verified by size, so the card can be formatted afterwards). <strong>Incremental images only</strong> skips every frame Capture has imported before, from this card or from the camera, whichever folder it went into — so a card with yesterday's frames still on it, imported into today's new folder, brings only today's. The finished line says how many were left on the card. Turn it off to take everything. <strong>Locked images only</strong> takes just the frames you protected on the camera: cull in-camera, ingest the keepers.</li>
+<li><strong>Download images</strong> copies the frames (each one verified by size, so the card can be formatted afterwards). <strong>Import: RAWs and JPEGs · RAWs only · JPEGs only</strong> — a camera set to shoot RAW + JPEG writes two files a frame, and the card line says so (<em>412 RAWs + 412 JPEGs</em>). Choose one kind and only that kind comes; the other stays on the card. Each sidecar goes only with its own file, and a sound memo goes with whichever comes. The choice is remembered. <strong>Incremental images only</strong> skips every frame Capture has imported before, from this card or from the camera, whichever folder it went into — so a card with yesterday's frames still on it, imported into today's new folder, brings only today's. The finished line says how many were left on the card. Turn it off to take everything. <strong>Locked images only</strong> takes just the frames you protected on the camera: cull in-camera, ingest the keepers.</li>
 <li><strong>Destination</strong> — the folder the copy goes into, named for the day (<strong>Today</strong>) or whatever you type.</li>
 <li><strong>Apply a template to everything ingested</strong> — the XMP template (headline, credit, source…) goes onto every frame as it lands, so nothing sits there with only a filename. <strong>Edit…</strong> changes it; <strong>Manage…</strong> opens the library.</li>
 <li><strong>Auto edit as they arrive</strong> — each frame that arrives unedited is straightened and cropped in the background, as <strong>Edit ▸ Auto Edit (Level + Crop)</strong> does (see <a href="#crop-and-straighten">Crop and straighten</a>). Colour and tone are left alone. A frame you have already started on is left as it is. The tick is remembered, and it applies to frames from the camera too.</li>
@@ -339,7 +339,7 @@ td:first-child { white-space: normal; }
 <h3 id="tethered-over-usb">Tethered over USB</h3>
 <p>Plug the body into the Mac with a USB-C cable. The ingest sheet opens on <strong>From Camera</strong>; choose <strong>Tethered (USB-C)</strong>. The Mac takes the camera and reads its card, and the sheet says how many frames it found and how many are locked.</p>
 <ol>
-<li><strong>Take from: Card 1 · Card 2 · Both</strong> — which of the camera's cards the frames come from. A body set to write the raw to card 1 and a JPEG to card 2 writes every frame twice; <strong>Card 1</strong> takes the raws only. The choice is remembered.</li>
+<li><strong>Take from: Card 1 · Card 2 · Both</strong> — which of the camera's cards the frames come from. A body set to write the raw to card 1 and a JPEG to card 2 writes every frame twice; <strong>Card 1</strong> takes the raws only. The choice is remembered. Beside it, <strong>RAWs and JPEGs · RAWs only · JPEGs only</strong> does the same by kind for a body writing both to one card: the kind not chosen is collected from the camera, so it is not left waiting, and not kept.</li>
 <li><strong>Pull <em>n</em> Frames Now</strong> (green) takes what is already on the card and not yet on the Mac — the morning's work, before you start listening. It looks at the newest six hundred frames on each card; for a whole card, take it out and put it in a reader.</li>
 <li><strong>Start Listening</strong> keeps taking frames as you work. What it takes depends on <strong>Locked images only</strong>:<ul>
 <li><strong>Off</strong> — every frame, a second after it is shot. The shutter, playback and Protect all work with the cable in, and every frame is still written to the card.</li>
@@ -1050,8 +1050,8 @@ td:first-child { white-space: normal; }
 </tr>
 <tr>
 <td>Each frame arrives twice, a raw and a JPEG</td>
-<td>The camera writes a JPEG to card 2 as well</td>
-<td><strong>Take from: Card 1</strong> on the ingest sheet</td>
+<td>The camera writes a JPEG as well, to card 2 or beside the raw</td>
+<td><strong>Import: RAWs only</strong> on the ingest sheet; tethered, <strong>Take from: Card 1</strong> when the JPEG is on card 2</td>
 </tr>
 <tr>
 <td>Incremental brought nothing</td>
