@@ -75,7 +75,7 @@ td:first-child { white-space: normal; }
 <section class="cover">
   <h1>APSI Capture — User's Manual</h1>
   <p class="sub">The photographer's app from Action Plus Sports Images: the card, the choice, the caption, the correction and the wire, in one window.</p>
-  <p class="meta">For build 473 · 19 December 2026</p>
+  <p class="meta">For build 479 · 22 December 2026</p>
 </section>
 
 <div class="toc"><span class="toctitle">Contents</span><ul>
@@ -132,6 +132,7 @@ td:first-child { white-space: normal; }
 </li>
 <li><a href="#caption">Caption</a><ul>
 <li><a href="#codes">Codes</a></li>
+<li><a href="#auto-caption">Auto Caption</a></li>
 <li><a href="#the-assignment">The assignment</a></li>
 <li><a href="#working-through-a-run">Working through a run</a></li>
 <li><a href="#voice-notes_1">Voice notes</a></li>
@@ -256,7 +257,7 @@ td:first-child { white-space: normal; }
 <figure id="fig-cell"><img src="figures/cell.jpg" alt="A frame on the contact sheet and the marks it carries."><figcaption><b>Figure 4.</b> A frame on the contact sheet and the marks it carries.</figcaption></figure>
 <ol>
 <li><strong>The batch colour</strong>, as a bar along the bottom.</li>
-<li><strong>Two dots</strong> — caption and edit, in the order your steps are in. Green is done, orange is started, none is untouched. Both green means ready.</li>
+<li><strong>Two dots</strong> — caption and edit, in the order your steps are in. Green is done, orange is started, none is untouched. A purple caption dot is one <a href="#auto-caption">Auto Caption</a> wrote, for you to check. Both green means ready.</li>
 <li><strong>A tick</strong> top-left: tagged.</li>
 <li><strong>An orange ring</strong>: the current frame. Frames picked with it have a dimmer ring and a tick top-right.</li>
 <li><strong>A microphone</strong> bottom-left: the camera recorded a voice note. Click it, or press <kbd>v</kbd>, to hear it.</li>
@@ -466,6 +467,17 @@ td:first-child { white-space: normal; }
 <p><strong>← Back</strong> and <strong>Next →</strong> (<kbd>⌘[</kbd>, <kbd>⌘]</kbd>) move without confirming. Nothing is lost by moving on: the words are saved as you type them. What the app needs to know is when a caption is <em>finished</em>, which is what confirming says — and it is what Transmit reports as <em>caption not confirmed</em> until you do.</p>
 <h3 id="codes">Codes</h3>
 <p>Type a code between full stops — <kbd>.81.</kbd> — and it becomes the player: <em>Oscar Piastri (81) of Australia and McLaren</em>. A code is one word, so the full stops in a name already in the caption — <em>Michael Penix Jr.</em>, <em>C.J. Henderson</em> — never stop the next code expanding. The lists come from code sheets — a squad list, an entry list, one you keep yourself — loaded under <strong>Metadata ▸ Code Replacement…</strong> (see <a href="#setting-up">Setting up</a>). A code that no sheet knows is left as typed.</p>
+<h3 id="auto-caption">Auto Caption</h3>
+<p><kbd>⇧C</kbd> (or <strong>Auto Caption</strong> on the Caption screen) writes who is in the current frame and what they are doing, in your code file's words. <strong>Metadata ▸ Auto Caption</strong> (<kbd>⇧⌥⌘C</kbd>) does the same for every frame picked. Both start at once, as the other Autos do. It is for baseball, basketball, football, hockey and soccer, and needs the game's code file with both teams in it, switched on in <strong>Metadata ▸ Code Replacement…</strong>; without one, the status line says so.</p>
+<p>It puts together the numbers and names on the shirts, your voice notes when they say a number, and the game's play-by-play. The pictures and voice notes are read on this Mac; the play-by-play comes over the internet, and without it more captions are left blank.</p>
+<ul>
+<li><strong>Period</strong> adds <em>during the first inning</em> or <em>during the third period</em>. <strong>Other team</strong> adds <em>against the Vancouver Canucks</em>. Tick either, both or neither in the <a href="#xmp-templates">template</a>, under the caption: each shoot keeps its own. A template that has never had them ticked adds both for Imagn and neither for anyone else.</li>
+<li><strong>What the player is doing</strong> is written when it is clear (<em>throws a pitch</em>), in general words when it is not (<em>with the puck</em>), or left out.</li>
+<li><strong>When it isn't sure who it is, the caption stays blank.</strong></li>
+<li><strong>Check every one.</strong> Some names will be wrong. A purple dot marks a caption Auto Caption wrote; <strong>Confirm</strong> turns it green, and until then Transmit reports <em>Auto Caption not checked</em>.</li>
+<li>It writes only on frames with no caption, or over its own unchecked words, never over yours. <kbd>⌘Z</kbd> takes back the whole run, and <kbd>Esc</kbd> stops one part-way. Over fifty frames, it asks first.</li>
+<li>One frame on its own early in a card may get fewer names right than a run over many: it learns the game from every frame it has read.</li>
+</ul>
 <h3 id="the-assignment">The assignment</h3>
 <p>Headline, event, sport, location, city and country, creator, credit, source, copyright and usage terms. Set once for the game — by the XMP template at ingest, or typed here — and every frame in the tab inherits it. Two commands push a template over frames already here:</p>
 <ul>
@@ -561,10 +573,10 @@ td:first-child { white-space: normal; }
 </ol>
 <p><strong>Photo moves behind the box</strong> is Lightroom's interaction, and the default: drag inside to move the picture, outside to straighten. <kbd>x</kbd> turns the box on its side; <kbd>return</kbd> keeps the crop, <kbd>esc</kbd> puts it back. Nothing is dimmed — what is being cut away stays at full brightness, which is how you decide whether to cut it. A thirds grid shows while framing and a fine grid while straightening, since finding level is the hard part. Straightening shrinks the box to keep it inside the photograph.</p>
 <p><strong>Auto Level</strong> (or <strong>Auto</strong> beside the angle) straightens the frame on its own uprights — poles, fence posts, glass stanchions, the edges of sign panels, goal posts — or on a level line running most of the way across it, and puts the angle on exactly as the slider would. Where several agree it goes with them. With no upright it can trust, it levels to the edge of the field, but only when it can see that edge running straight across most of the frame; it never assumes a field. It also asks the camera. The Canon R1 writes its own level into every raw and JPEG, the one you see in the viewfinder, and Auto Level weighs the picture against it: a tall, clear post still decides, a leaning one does not, and of two posts that disagree it takes the one nearer the camera's level. Where there is nothing straight to go by, it uses the camera's level. The camera's level is not used for other bodies, for a frame held vertically, or for a JPEG cropped or resized since it left the camera; there, with nothing straight in the picture, it says so and leaves the angle as it was. It reads the picture you see, so check the result as you would your own, and adjust the slider if you disagree.</p>
-<p><strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘U</kbd>) does the same to every frame picked, from the grid or anywhere else: each frame is read on its own and given its own angle, not the first frame's. The status bar counts them through, and says how many had nothing straight to go by; those are left as they were. One <kbd>⌘Z</kbd> takes the whole batch back.</p>
+<p><strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘L</kbd>) does the same to every frame picked, from the grid or anywhere else: each frame is read on its own and given its own angle, not the first frame's. The status bar counts them through, and says how many had nothing straight to go by; those are left as they were. One <kbd>⌘Z</kbd> takes the whole batch back.</p>
 <p><strong>Auto Crop</strong> crops the frame the way the desk crops: on the player the camera was focused on, with the ball if it is close, the players touching him, and a keeper lying near him, but not a player with his back to the camera. A keeper making a save keeps the ball he is reaching or diving for, even when it is on the ground. The size follows the size of the play: a small, distant player gets a generous frame, a big one is barely cropped. It goes vertical only when the play is narrow enough for a vertical to hold it whole (never in hockey or baseball). The play sits level, with a little more room above than below. In soccer, hockey and NFL a horizontal puts the player a little off centre, with the space toward the ball, or the way he is facing. A ball close against the edge is given a little room. An edge never cuts another player's face in half, and never a hand or a foot of the play: the crop moves, or grows, to take them in. A foot the photograph itself cuts off is cut cleanly at mid-shin rather than half shown. An F1 car, or a pack of them, is sized as a car, and a pack is centred on the car at the focus point; a line-up keeps the whole line, whether it is shot as a panorama or in a single frame. The sport is the one chosen in the template or the Assignment panel. On <strong>Automatic</strong> it is read from the headline, event and keywords, and the menu says what it made of them: a school fixture often names no sport, and Auto Crop then uses general rules, which fit less well. Every crop keeps the photograph's own ratio, horizontal or vertical. It crops at the angle the frame has, and the box stays on the photograph. It never chooses to keep a frame wide for the place — that is yours. Where it finds nothing to crop on, it says so and leaves the crop as it was.</p>
 <p><strong>Auto Edit</strong> (the <strong>Level + Crop</strong> button) is the two together: Auto Level first, then Auto Crop on the straightened picture. Colour and tone are left alone. <kbd>⇧A</kbd> adds Auto Tone, read from each frame as it arrived, as the Edit screen's <strong>Auto</strong> reads it. Use <kbd>x</kbd> if it chose the other shape.</p>
-<p>The keys <kbd>a</kbd>, <kbd>⇧A</kbd>, <kbd>l</kbd> and <kbd>k</kbd> act on the current frame only, never on the frames picked, and at once: nothing waits for them, and they wait for nothing, so you can press one after another. On the big view, Caption and Edit, the frame is read for them as soon as it has been on screen half a second, so the key only puts on what is already known. <strong>Edit ▸ Auto Crop</strong> (<kbd>⌥⌘R</kbd>), <strong>Edit ▸ Auto Edit (Level + Crop)</strong> (<kbd>⌥⌘E</kbd>), <strong>Edit ▸ Auto Edit + Tone (Level + Crop + Tone)</strong> (<kbd>⇧⌥⌘E</kbd>) and <strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘U</kbd>) do the same to every frame picked, each read on its own, and one <kbd>⌘Z</kbd> takes the batch back. Past fifty frames they ask first; <kbd>Esc</kbd> in the grid stops a batch, and nothing changes. The ingest sheet can Auto Edit every frame as it arrives (see <a href="#ingest-a-card">Ingest a card</a>).</p>
+<p>The keys <kbd>a</kbd>, <kbd>⇧A</kbd>, <kbd>l</kbd> and <kbd>k</kbd> act on the current frame only, never on the frames picked, and at once: nothing waits for them, and they wait for nothing, so you can press one after another. On the big view, Caption and Edit, the frame is read for them as soon as it has been on screen half a second, so the key only puts on what is already known. <strong>Edit ▸ Auto Crop</strong> (<kbd>⌥⌘K</kbd>), <strong>Edit ▸ Auto Edit (Level + Crop)</strong> (<kbd>⌥⌘A</kbd>), <strong>Edit ▸ Auto Edit + Tone (Level + Crop + Tone)</strong> (<kbd>⇧⌥⌘A</kbd>) and <strong>Edit ▸ Auto Level</strong> (<kbd>⌥⌘L</kbd>) do the same to every frame picked, each read on its own, and one <kbd>⌘Z</kbd> takes the batch back. Each menu key is <kbd>⌥⌘</kbd> with the Auto's own key. Past fifty frames they ask first; <kbd>Esc</kbd> in the grid stops a batch, and nothing changes. The ingest sheet can Auto Edit every frame as it arrives (see <a href="#ingest-a-card">Ingest a card</a>).</p>
 <h3 id="before-and-after">Before and after</h3>
 <p><kbd>\</kbd> shows the frame as it came off the camera; press it again for your version.</p>
 <h3 id="working-across-a-run">Working across a run</h3>
@@ -651,11 +663,11 @@ td:first-child { white-space: normal; }
 <li><strong>New…</strong> and <strong>Edit…</strong> open the editor; <strong>Reload All</strong> re-reads the files.</li>
 <li><strong>Use for Ingest</strong> makes one the ingest sheet's choice.</li>
 </ul>
-<p>A template without a caption of its own leaves the caption to be built as a sentence around your words.</p>
+<p>A template with a blank caption leaves each frame's caption as only your words.</p>
 <p><strong>Sport</strong> tells Auto Crop how to frame the game. <strong>Automatic</strong> reads it from the headline, event and keywords, and shows the sport it found. If it found none, the line under the menu turns orange: choose the sport there. Frames already in get it with <strong>Apply XMP to All Frames…</strong> (<kbd>⇧⌘T</kbd>). The sport stays in Capture's sidecars; it is not in a picture you send.</p>
 <p><strong>An ICON template builds ICON's caption.</strong> Import ICON's <kbd>.XMP</kbd> for the match and the template's caption becomes ICON's sentence, in their order, with the place for your words straight after the dateline — you type only the action. The city, state, venue (<em>Location</em>), the fixture and the credit come from ICON's file; each frame's own day fills the dateline and the date. A frame captioned <em>Seattle Seahawks quarterback Sam Darnold (14) passes</em> goes out as:</p>
 <p><em>SANTA CLARA, CA - FEBRUARY 08: Seattle Seahawks quarterback Sam Darnold (14) passes during the Super Bowl on February 8, 2026, at Levi's Stadium in Santa Clara, CA. (Photo by Bob Kupbens/Icon Sportswire)</em></p>
-<p>To change the game, edit <strong>Event</strong> in the template — <em>college basketball game between the UCLA Bruins and the USC Trojans</em> — and every frame's caption follows. <strong>ICON caption</strong> in the template editor gives any template the same caption; a fact left empty takes its words with it (no venue, no <em>at …</em>).</p>
+<p>To change the game, edit <strong>Event</strong> in the template — <em>college basketball game between the UCLA Bruins and the USC Trojans</em> — and every frame's caption follows. <strong>Use ICON's caption</strong> in the template editor puts the same caption in any template; pressing it again puts ICON's caption back over any changes you made to it (<strong>Cancel</strong> leaves the template as it was saved), and a fact left empty takes its words with it (no venue, no <em>at …</em>). The <strong>?</strong> beside it explains the caption's parts. Under them, <strong>Auto Caption adds: Period, Other team</strong> sets what <a href="#auto-caption">Auto Caption</a> adds for this shoot; it stays in Capture's sidecars and is not in a picture you send.</p>
 <h3 id="code-replacement">Code replacement</h3>
 <p><strong>Metadata ▸ Code Replacement…</strong>. The sheets that turn <kbd>.81.</kbd> into a name.</p>
 <figure id="fig-codes"><img src="figures/codes.jpg" alt="Code Replacement. The files consulted, and the two codes that mean different things in different files."><figcaption><b>Figure 14.</b> Code Replacement. The files consulted, and the two codes that mean different things in different files.</figcaption></figure>
@@ -699,7 +711,7 @@ td:first-child { white-space: normal; }
 <tr>
 <td>Two dots — caption, then edit (they swap if Edit comes before Caption in your order)</td>
 <td>under the thumbnail; by the name on the big view and the edit screen; by the Confirm buttons; in the Transmit list</td>
-<td>green done, orange started, none untouched. Caption: orange is words typed but not confirmed. Edit: green is a correction made. Both green is ready</td>
+<td>green done, orange started, none untouched. Caption: orange is words typed but not confirmed, purple is Auto Caption's words to check. Edit: green is a correction made. Both green is ready</td>
 </tr>
 <tr>
 <td>Colour bar</td>
@@ -746,7 +758,7 @@ td:first-child { white-space: normal; }
 <h3 id="the-status-bar">The status bar</h3>
 <p>Left to right: what the app is doing (<em>Scanning…</em>, or the current frame and the batch counts), the <strong>ftp</strong> and <strong>tethered</strong> lights, the <strong>Sideline</strong> phone when Capture is serving it (green while the phone is in touch), how many frames are ready, the loupe slider and factor, and every key with what it does. Press a key while a text field has the keyboard and the field gets it: click a photograph to take the keys back.</p>
 <h3 id="keyboard-shortcuts">Keyboard shortcuts</h3>
-<p>Single letters work whenever a text field does not have the keyboard.</p>
+<p>Single letters work whenever a text field does not have the keyboard. <strong>Help ▸ Keyboard Shortcuts</strong> (<kbd>⌘/</kbd>) puts every key on one sheet, each single key beside its menu key; <kbd>Esc</kbd> or <kbd>⌘/</kbd> again puts it away.</p>
 <h4 id="screens-and-views">Screens and views</h4>
 <div class="table"><table>
 <thead>
@@ -811,6 +823,10 @@ td:first-child { white-space: normal; }
 <tr>
 <td><kbd>⌘?</kbd></td>
 <td>This manual</td>
+</tr>
+<tr>
+<td><kbd>⌘/</kbd></td>
+<td>Keyboard Shortcuts: every key on one sheet</td>
 </tr>
 </tbody>
 </table></div>
@@ -898,6 +914,14 @@ td:first-child { white-space: normal; }
 <td>Copy the caption, paste the caption</td>
 </tr>
 <tr>
+<td><kbd>⇧C</kbd></td>
+<td>Auto Caption on the current frame</td>
+</tr>
+<tr>
+<td><kbd>⇧⌥⌘C</kbd></td>
+<td>Auto Caption on every frame picked</td>
+</tr>
+<tr>
 <td><kbd>⇧⌘T</kbd></td>
 <td>Apply XMP to All Frames…</td>
 </tr>
@@ -953,19 +977,19 @@ td:first-child { white-space: normal; }
 <td>Auto Tone, Auto White Balance</td>
 </tr>
 <tr>
-<td><kbd>⌥⌘U</kbd></td>
+<td><kbd>⌥⌘L</kbd></td>
 <td>Auto Level — every frame picked, each to its own angle</td>
 </tr>
 <tr>
-<td><kbd>⌥⌘R</kbd></td>
+<td><kbd>⌥⌘K</kbd></td>
 <td>Auto Crop — every frame picked, each its own crop</td>
 </tr>
 <tr>
-<td><kbd>⌥⌘E</kbd></td>
+<td><kbd>⌥⌘A</kbd></td>
 <td>Auto Edit (Level + Crop) — every frame picked: Auto Level, then Auto Crop on the straightened picture</td>
 </tr>
 <tr>
-<td><kbd>⇧⌥⌘E</kbd></td>
+<td><kbd>⇧⌥⌘A</kbd></td>
 <td>Auto Edit + Tone (Level + Crop + Tone) — every frame picked, each levelled, cropped and toned on its own</td>
 </tr>
 <tr>
@@ -1023,6 +1047,11 @@ td:first-child { white-space: normal; }
 <td>Transmit says <em>caption not confirmed</em></td>
 <td>Words were typed but <kbd>⌘⏎</kbd> or <kbd>⌘S</kbd> was never pressed</td>
 <td>Open the frame, press <kbd>⌘S</kbd> — or <kbd>⌘K</kbd> from anywhere</td>
+</tr>
+<tr>
+<td>Transmit says <em>Auto Caption not checked</em></td>
+<td>Auto Caption wrote the words and nobody has confirmed them</td>
+<td>Open the frame, check the name, press <kbd>⌘S</kbd></td>
 </tr>
 <tr>
 <td>Transmit says <em>not edited</em></td>
